@@ -23667,9 +23667,11 @@ fsevents@^1.2.7:
   linkType: hard
 
 "ua-parser-js@npm:^0.7.18, ua-parser-js@npm:^0.7.30":
-  version: 0.7.35
-  resolution: "ua-parser-js@npm:0.7.35"
-  checksum: 0a332e8d72d277e62f29ecb3a33843b274de93eb9378350b746ea0f89ef05ee09c94f2c1fdab8001373ad5e95a48beb0a94f39dc1670c908db9fc9b8f0876204
+  version: 0.7.42
+  resolution: "ua-parser-js@npm:0.7.42"
+  bin:
+    ua-parser-js: script/cli.js
+  checksum: 2739d636b567ccee904d3d25b64a41e0460cafbd380fa764a4e43d53e643a92f7ed8502ea8ea0c4460ca2a55bb4485433fc8e643dbee9dfd43312c3d37acb3c0
   languageName: node
   linkType: hard
 
